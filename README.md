@@ -1,6 +1,6 @@
 # DualSimNet: Learning with Time Series Noisy Labels via Intra- and Inter-class Similarity
 
-This is the official code for our paper "DualSimNet: Learning with Time Series Noisy Labels via Intra- and Inter-class Similarity".
+This is the official code for our paper [*"DualSimNet: Learning with Time Series Noisy Labels via Intra- and Inter-class Similarity"*](https://www.computer.org/csdl/journal/bd/5555/01/11843996/2mf6P4VaVHO).
 
 ## Abstract
 
@@ -42,5 +42,13 @@ python main.py --archive UEA --dataset ArticularyWordRecognition --noise_type sy
 ```
 
 ## Citation
-
+```bash
 If you use this code for your research, please cite our paper:
+@article{zhou2026dualsimnet,
+  title={DualSimNet: Learning With Time Series Noisy Labels Via Intra-and Inter-Class Similarity},
+  author={Zhou, Yujue and Yang, Kaixiang and Yang, Shuanghua and Liu, Jiarong},
+  journal={IEEE Transactions on Big Data},
+  year={2026},
+  publisher={IEEE}
+}
+```

@@ -42,8 +42,8 @@ python main.py --archive UEA --dataset ArticularyWordRecognition --noise_type sy
 ```
 
 ## Citation
-```bash
 If you use this code for your research, please cite our paper:
+```bash
 @article{zhou2026dualsimnet,
   title={DualSimNet: Learning With Time Series Noisy Labels Via Intra-and Inter-Class Similarity},
   author={Zhou, Yujue and Yang, Kaixiang and Yang, Shuanghua and Liu, Jiarong},
